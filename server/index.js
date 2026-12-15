@@ -87,6 +87,3 @@ app.get("*", (req, res) => {
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`🚀 Server running on http://localhost:${PORT}`));
-```[cite: 1, 2]
-
-Push that file to `main` and redeploy on Render, and paste the exact Render error log here if it still fails.
